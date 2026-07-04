@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Walmart | AI Fit Assistant</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --walmart-blue: #0071ce;
+    --walmart-yellow: #ffc220;
+    --walmart-dark: #004f8a;
+    --bg-dark: #0a0e14;
+  }
+  
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: var(--bg-dark);
+    color: white;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  header {
+    background: var(--walmart-blue);
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 100;
+  }
+
+  .logo-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    font-size: 18px;
+  }
+
+  .spark { color: var(--walmart-yellow); font-size: 22px; }
+
+  .main-container {
+    flex: 1;
+    display: flex;
+    position: relative;
+  }
+
+  .camera-view {
+    flex: 1;
+    position: relative;
+    background: #000;
+  }
+
+  video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.8;
+  }
+
+  /* ── INTERMEDIATE SCANNER UI ── */
+  .scanner-overlay {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .guide-box {
+    width: 320px;
+    height: 550px;
+    border: 2px solid rgba(255,255,255,0.2);
+    position: relative;
+    border-radius: 20px;
+  }
+
+  .corner {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border: 4px solid var(--walmart-yellow);
+  }
+  .tl { top: -2px; left: -2px; border-right: 0; border-bottom: 0; border-top-left-radius: 15px; }
+  .tr { top: -2px; right: -2px; border-left: 0; border-bottom: 0; border-top-right-radius: 15px; }
+  .bl { bottom: -2px; left: -2px; border-right: 0; border-top: 0; border-bottom-left-radius: 15px; }
+  .br { bottom: -2px; right: -2px; border-left: 0; border-top: 0; border-bottom-right-radius: 15px; }
+
+  .scan-line {
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: var(--walmart-yellow);
+    box-shadow: 0 0 15px var(--walmart-yellow);
+    animation: scanMove 4s ease-in-out infinite;
+  }
+
+  @keyframes scanMove {
+    0%, 100% { top: 5%; opacity: 0.2; }
+    50% { top: 95%; opacity: 1; }
+  }
+
+  /* ── MEASUREMENT PANEL ── */
+  .side-panel {
+    width: 300px;
+    background: #12171e;
+    border-left: 1px solid #21262d;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .panel-title {
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--walmart-yellow);
+  }
+
+  .meas-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .meas-item {
+    background: #1c2128;
+    padding: 15px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 3px solid transparent;
+    transition: 0.3s;
+  }
+
+  .meas-item.active {
+    border-left-color: var(--walmart-yellow);
+    background: #252b35;
+  }
+
+  .meas-label { font-size: 12px; color: #8b949e; }
+  .meas-val { font-family: monospace; font-size: 18px; font-weight: 700; color: white; }
+
+  .status-area {
+    margin-top: auto;
+    background: #1c2128;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+  }
+
+  #status-text { font-size: 13px; margin-bottom: 12px; color: #8b949e; }
+
+  .progress-bar {
+    height: 6px;
+    background: #0d1117;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 20px;
+  }
+
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--walmart-blue), var(--walmart-yellow));
+    transition: width 0.3s;
+  }
+
+  .btn-save {
+    background: var(--walmart-yellow);
+    color: #0d1117;
+    border: none;
+    width: 100%;
+    padding: 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    display: none;
+    transition: 0.2s;
+  }
+
+  .btn-save:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(255, 194, 32, 0.3); }
+
+  .live-tag {
+    background: #ff4d4d;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-area">
+    <span class="spark">✦</span>
+    <span>Walmart AI Fit Assistant</span>
+  </div>
+  <div class="live-tag">LIVE ANALYSIS</div>
+</header>
+
+<div class="main-container">
+  <div class="camera-view">
+    <video id="webcam-feed" autoplay playsinline></video>
+    <div class="scanner-overlay">
+      <div class="guide-box">
+        <div class="corner tl"></div>
+        <div class="corner tr"></div>
+        <div class="corner bl"></div>
+        <div class="corner br"></div>
+        <div class="scan-line"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="side-panel">
+    <div class="panel-title">Real-Time Data</div>
+    <div class="meas-list">
+      <div class="meas-item" id="meas-height">
+        <div class="meas-label">Height</div>
+        <div class="meas-val">-- cm</div>
+      </div>
+      <div class="meas-item" id="meas-chest">
+        <div class="meas-label">Chest</div>
+        <div class="meas-val">-- cm</div>
+      </div>
+      <div class="meas-item" id="meas-waist">
+        <div class="meas-label">Waist</div>
+        <div class="meas-val">-- cm</div>
+      </div>
+      <div class="meas-item" id="meas-hips">
+        <div class="meas-label">Hips</div>
+        <div class="meas-val">-- cm</div>
+      </div>
+    </div>
+
+    <div class="status-area">
+      <div id="status-text">Calibrating AI Sensors...</div>
+      <div class="progress-bar">
+        <div class="progress-fill" id="accuracy-fill"></div>
+      </div>
+      <button class="btn-save" id="btn-done" onclick="finishScan()">SAVE MEASUREMENTS</button>
+    </div>
+  </div>
+</div>
+
+<script src="measurement.js"></script>
+</body>
+</html>

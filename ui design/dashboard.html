@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Walmart | Retailer Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="dashboard.css" />
+</head>
+<body>
+
+<div class="dashboard-container">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <span class="spark">✦</span>
+      <span class="brand-text">Retailer Portal</span>
+    </div>
+    <ul class="nav-links">
+      <li class="active"><a href="#">📊 Overview</a></li>
+      <li><a href="#">📦 Orders</a></li>
+      <li><a href="#">👕 Products & Inventory</a></li>
+      <li><a href="atelier.html">🪞 Virtual Atelier</a></li>
+      <li><a href="#">👥 Customers</a></li>
+      <li><a href="license.html" target="_blank" style="background: rgba(255, 194, 32, 0.1); border-radius: 8px;"><strong style="color: #ffc220;">🔑 Software License</strong></a></li>
+      <li><a href="#">⚙️ Settings</a></li>
+    </ul>
+    <div class="sidebar-footer">
+      <button onclick="window.location.href='index.html'">Log Out</button>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <header class="top-bar">
+      <div class="page-title">Dashboard Overview</div>
+      <div class="user-profile">
+        <button onclick="window.location.href='/api/admin/download-db'" style="background: #0071dc; color: white; border: none; padding: 8px 15px; border-radius: 4px; font-size: 13px; font-weight: 600; cursor: pointer; margin-right: 15px;">💾 Download DB (JSON)</button>
+        <span>Admin User</span>
+        <div class="avatar">A</div>
+      </div>
+    </header>
+
+    <div class="content-wrapper">
+      
+      <!-- KPI CARDS -->
+      <section class="kpi-grid">
+        <div class="kpi-card">
+          <h3>Total Revenue (30 Days)</h3>
+          <div class="kpi-value">₹24,500</div>
+          <div class="kpi-trend positive">+12% vs last month</div>
+        </div>
+        <div class="kpi-card">
+          <h3>Active Orders</h3>
+          <div class="kpi-value">142</div>
+          <div class="kpi-trend">Stable</div>
+        </div>
+        <div class="kpi-card highlight">
+          <h3>Global Return Rate</h3>
+          <div class="kpi-value">4.2%</div>
+          <div class="kpi-trend positive">-8% due to Virtual Try-On</div>
+        </div>
+      </section>
+
+      <!-- RETURN ANALYTICS SECTION -->
+      <section class="analytics-section">
+        <div class="section-header">
+          <h2>Product Return Analytics</h2>
+          <p>Detailed breakdown of return rates and top 5 customer reasons per product.</p>
+        </div>
+        
+        <div id="return-data-container" class="return-data-grid">
+          <!-- Populated by dashboard.js -->
+        </div>
+      </section>
+
+      <!-- RETURN RATE COMPARISON CHART -->
+      <section class="analytics-section" style="margin-top: 40px;">
+        <div class="section-header">
+          <h2>📊 Return Rate Comparison</h2>
+          <p>Visual comparison of return rates across all products — higher bar = more returns.</p>
+        </div>
+        <div style="background: white; border-radius: 12px; padding: 30px; box-shadow: 0 2px 12px rgba(0,0,0,0.07);">
+          <canvas id="returnRateChart" height="100"></canvas>
+        </div>
+      </section>
+
+      <!-- CUSTOMER & ORDER MANAGEMENT -->
+      <section class="analytics-section" style="margin-top: 40px;">
+        <div class="section-header">
+          <h2>👥 Customer Management</h2>
+          <p>View registered users, their measurements, and activity stored in the local database.</p>
+        </div>
+        <div id="admin-users-list" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px;">
+          <!-- Populated by JS with detailed cards -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

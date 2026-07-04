@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Walmart | Admin — Try-On Manager</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="dashboard.css" />
+<style>
+  .product-tryon-card {
+    background: white;
+    border: 1px solid #dfe3e8;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    transition: 0.2s;
+  }
+  .product-tryon-card:hover { border-color: #0071ce; }
+  .product-thumb { width: 80px; height: 80px; object-fit: contain; border-radius: 6px; background: #f4f6f8; padding: 4px; }
+  .product-tryon-info { flex: 1; }
+  .product-tryon-info h4 { margin: 0 0 6px; font-size: 15px; }
+  .product-tryon-info p { margin: 0; font-size: 13px; color: #637381; }
+  .status-badge { display: inline-block; padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; margin-top: 8px; }
+  .status-badge.has { background: #d1fae5; color: #065f46; }
+  .status-badge.missing { background: #fee2e2; color: #991b1b; }
+  .tryon-preview { width: 120px; height: 120px; object-fit: cover; border-radius: 6px; border: 2px solid #0071ce; }
+  .upload-btn {
+    background: #0071ce;
+    color: white;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: 0.2s;
+  }
+  .upload-btn:hover { background: #004f8a; }
+  .upload-status { font-size: 12px; margin-top: 6px; display: none; }
+</style>
+</head>
+<body>
+<div class="dashboard-container">
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-header"><span class="spark">✦</span><span class="brand-text">Retailer Portal</span></div>
+    <ul class="nav-links">
+      <li><a href="dashboard.html">📊 Overview</a></li>
+      <li><a href="#">📦 Orders</a></li>
+      <li class="active"><a href="#">🪞 Try-On Manager</a></li>
+      <li><a href="#">⚙️ Settings</a></li>
+    </ul>
+    <div class="sidebar-footer"><button onclick="window.location.href='index.html'">Log Out</button></div>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <header class="top-bar">
+      <div class="page-title">Try-On Reference Manager</div>
+      <div class="user-profile"><span>Admin</span><div class="avatar">A</div></div>
+    </header>
+
+    <div class="content-wrapper">
+      <div class="section-header" style="margin-bottom:24px;">
+        <h2>Manage Try-On Reference Images</h2>
+        <p style="color:#637381; font-size:14px; margin-top:4px;">Upload a dedicated garment photo for each product. These images are used by the AI to generate the virtual try-on output — they should show the garment clearly against a plain background.</p>
+      </div>
+
+      <div id="products-container" style="display:flex; flex-direction:column; gap:16px;">
+        <div style="text-align:center; padding:40px; color:#637381;">Loading products...</div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+const API = 'http://localhost:8000';
+
+const CATALOG_IMAGES = {
+  1: 'assets/images/polo.png',
+  2: 'assets/images/louisphilippe.png',
+  3: 'assets/images/dress.png',
+  4: 'assets/images/hoodie.png',
+  5: 'assets/images/blazer.png',
+};
+
+async function loadProducts() {
+  try {
+    const res = await fetch(`${API}/api/admin/products`);
+    const data = await res.json();
+    renderProducts(data.products);
+  } catch (err) {
+    document.getElementById('products-container').innerHTML =
+      `<div style="color:#ef4444; padding:20px;">⚠️ Cannot connect to Try-On API at ${API}. Make sure tryon_api.py is running.</div>`;
+  }
+}
+
+function renderProducts(products) {
+  const container = document.getElementById('products-container');
+  container.innerHTML = products.map(p => `
+    <div class="product-tryon-card">
+      <img class="product-thumb" src="${CATALOG_IMAGES[p.id] || ''}" alt="${p.name}" />
+      <div class="product-tryon-info">
+        <h4>${p.name}</h4>
+        <p>ID: ${p.id} &nbsp;|&nbsp; Color: ${p.color || 'N/A'} &nbsp;|&nbsp; Material: ${p.material || 'N/A'}</p>
+        <span class="status-badge ${p.has_tryon_image ? 'has' : 'missing'}">
+          ${p.has_tryon_image ? '✔ Reference Image Set' : '✘ No Reference Image'}
+        </span>
+        <br/>
+        <label for="file-${p.id}" class="upload-btn" style="display:inline-block; cursor:pointer;">
+          ${p.has_tryon_image ? '🔄 Replace Reference Image' : '📁 Upload Reference Image'}
+        </label>
+        <input type="file" id="file-${p.id}" accept="image/*" style="display:none;"
+               onchange="uploadReference(${p.id}, this)" />
+        <div class="upload-status" id="status-${p.id}"></div>
+      </div>
+      ${p.has_tryon_image ? `<img class="tryon-preview" src="${API}/api/admin/tryon-image/${p.id}?t=${Date.now()}" alt="Current Reference" />` : ''}
+    </div>
+  `).join('');
+}
+
+async function uploadReference(productId, input) {
+  const file = input.files[0];
+  if (!file) return;
+
+  const statusEl = document.getElementById(`status-${productId}`);
+  statusEl.style.display = 'block';
+  statusEl.style.color = '#637381';
+  statusEl.textContent = '⏳ Uploading...';
+
+  const formData = new FormData();
+  formData.append('product_id', productId);
+  formData.append('file', file);
+
+  try {
+    const res = await fetch(`${API}/api/admin/upload-tryon`, {
+      method: 'POST',
+      body: formData,
+    });
+    const data = await res.json();
+
+    if (data.success) {
+      statusEl.style.color = '#065f46';
+      statusEl.textContent = '✔ Uploaded successfully! Refreshing...';
+      setTimeout(() => loadProducts(), 1500);
+    } else {
+      statusEl.style.color = '#991b1b';
+      statusEl.textContent = `✘ Error: ${data.detail || data.message}`;
+    }
+  } catch (err) {
+    statusEl.style.color = '#991b1b';
+    statusEl.textContent = `✘ Upload failed: ${err.message}`;
+  }
+}
+
+loadProducts();
+</script>
+</body>
+</html>

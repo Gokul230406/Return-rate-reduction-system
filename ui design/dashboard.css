@@ -1,0 +1,235 @@
+:root {
+  --walmart-blue: #0071ce;
+  --walmart-yellow: #ffc220;
+  --bg-main: #f4f6f8;
+  --bg-card: #ffffff;
+  --text-main: #1a1a1a;
+  --text-sub: #637381;
+  --border-light: #dfe3e8;
+  --success: #22c55e;
+  --danger: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-main);
+  color: var(--text-main);
+}
+
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ── SIDEBAR ── */
+.sidebar {
+  width: 260px;
+  background-color: #002244; /* Darker Walmart Blue */
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-header {
+  padding: 24px;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.spark { color: var(--walmart-yellow); }
+
+.nav-links {
+  list-style: none;
+  padding: 20px 0;
+  flex: 1;
+}
+
+.nav-links li a {
+  display: block;
+  padding: 15px 24px;
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-links li.active a, .nav-links li a:hover {
+  background-color: rgba(255,255,255,0.1);
+  color: white;
+  border-left: 4px solid var(--walmart-yellow);
+}
+
+.sidebar-footer {
+  padding: 24px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.sidebar-footer button {
+  width: 100%;
+  background: transparent;
+  color: white;
+  border: 1px solid rgba(255,255,255,0.3);
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.sidebar-footer button:hover { background: rgba(255,255,255,0.1); }
+
+
+/* ── MAIN CONTENT ── */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.top-bar {
+  background-color: var(--bg-card);
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.page-title {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background-color: var(--walmart-yellow);
+  color: #002244;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.content-wrapper {
+  padding: 40px;
+}
+
+/* ── KPI CARDS ── */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.kpi-card {
+  background-color: var(--bg-card);
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  border: 1px solid var(--border-light);
+}
+
+.kpi-card h3 {
+  font-size: 14px;
+  color: var(--text-sub);
+  margin-bottom: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.kpi-value {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.kpi-trend { font-size: 13px; color: var(--text-sub); font-weight: 500; }
+.kpi-trend.positive { color: var(--success); }
+.kpi-trend.negative { color: var(--danger); }
+
+.kpi-card.highlight {
+  border-top: 4px solid var(--walmart-blue);
+}
+
+/* ── ANALYTICS SECTION ── */
+.analytics-section {
+  background-color: var(--bg-card);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  border: 1px solid var(--border-light);
+  padding: 30px;
+}
+
+.section-header { margin-bottom: 24px; }
+.section-header h2 { font-size: 20px; margin-bottom: 8px; }
+.section-header p { color: var(--text-sub); font-size: 14px; }
+
+.return-data-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.product-return-card {
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  gap: 30px;
+}
+
+.prod-info {
+  flex: 1;
+  border-right: 1px solid var(--border-light);
+  padding-right: 20px;
+}
+
+.prod-name { font-weight: 600; font-size: 16px; margin-bottom: 10px; color: var(--walmart-blue); }
+.prod-rate-box {
+  background: var(--bg-main);
+  padding: 12px;
+  border-radius: 6px;
+  display: inline-block;
+}
+.prod-rate-label { font-size: 12px; color: var(--text-sub); text-transform: uppercase; }
+.prod-rate-val { font-size: 24px; font-weight: 700; color: var(--danger); }
+.prod-rate-val.good { color: var(--success); }
+
+.prod-reasons {
+  flex: 2;
+}
+
+.prod-reasons h4 { font-size: 14px; margin-bottom: 12px; color: var(--text-sub); }
+.reason-list { list-style: none; }
+.reason-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 14px;
+}
+.reason-item:last-child { border-bottom: none; }
+.reason-text { color: var(--text-main); }
+.reason-pct { font-weight: 600; color: var(--text-sub); }

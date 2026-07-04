@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walmart Software Integration | Official License</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --walmart-blue: #0071dc;
+            --walmart-yellow: #ffc220;
+            --dark: #1d1d1f;
+            --light: #f5f5f7;
+        }
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: radial-gradient(circle at top right, #004c99, #001f3f);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+        .license-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+            padding: 50px;
+            width: 100%;
+            max-width: 650px;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+            position: relative;
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .walmart-logo-official {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+        .logo-symbol {
+            width: 50px;
+            height: 50px;
+            background: var(--walmart-yellow);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: #333;
+        }
+        .logo-text {
+            font-size: 28px;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+        .license-title {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            color: var(--walmart-yellow);
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        .project-name {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 25px;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+        .feature-item {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 13px;
+            font-weight: 500;
+        }
+        .feature-item span {
+            color: var(--walmart-yellow);
+            font-size: 18px;
+        }
+        .product-key-box {
+            background: #000;
+            border: 2px solid var(--walmart-blue);
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            position: relative;
+        }
+        .key-label {
+            font-size: 11px;
+            text-transform: uppercase;
+            color: #666;
+            margin-bottom: 8px;
+            letter-spacing: 2px;
+        }
+        .key-string {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 22px;
+            font-weight: 700;
+            color: #fff;
+            letter-spacing: 3px;
+        }
+        .copy-hint {
+            margin-top: 10px;
+            font-size: 12px;
+            color: var(--walmart-blue);
+            cursor: pointer;
+        }
+        .footer-note {
+            margin-top: 30px;
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.5);
+            text-align: center;
+        }
+        .seal {
+            position: absolute;
+            bottom: -20px;
+            right: 40px;
+            width: 100px;
+            height: 100px;
+            background: var(--walmart-yellow);
+            border-radius: 50%;
+            color: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            font-weight: 900;
+            text-align: center;
+            transform: rotate(-15deg);
+            border: 4px double #333;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="license-card">
+        <div class="walmart-logo-official">
+            <div class="logo-symbol">☀</div>
+            <div class="logo-text">Walmart <span style="font-weight: 300;">Global Tech</span></div>
+        </div>
+
+        <div class="license-title">Authorized Integration Key</div>
+        <div class="project-name">ShopWave AI Retailer Suite</div>
+
+        <div class="feature-grid" style="grid-template-columns: 1fr;">
+            <!-- MODULE 1: AI MEASUREMENT -->
+            <div class="feature-item" style="justify-content: space-between; padding: 20px;">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <span style="font-size: 24px;">📏</span>
+                    <div>
+                        <div style="font-weight: 700; font-size: 15px;">Real-time AI Body Measurement</div>
+                        <div style="font-size: 11px; opacity: 0.7;">v4.2 | Enterprise High-Precision</div>
+                    </div>
+                </div>
+                <button onclick="window.open('measurement.html', '_blank')" style="background: var(--walmart-blue); color: white; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 12px;">Launch Software</button>
+            </div>
+
+            <!-- MODULE 2: VIRTUAL TRY-ON -->
+            <div class="feature-item" style="justify-content: space-between; padding: 20px;">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <span style="font-size: 24px;">🪞</span>
+                    <div>
+                        <div style="font-weight: 700; font-size: 15px;">Multimodal Virtual Try-On Hub</div>
+                        <div style="font-size: 11px; opacity: 0.7;">v2.0 | Gemini Vision Powered</div>
+                    </div>
+                </div>
+                <button onclick="window.open('atelier.html', '_blank')" style="background: var(--walmart-blue); color: white; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 12px;">Launch Engine</button>
+            </div>
+
+            <!-- MODULE 3: CHECKOUT ALERTS -->
+            <div class="feature-item" style="justify-content: space-between; padding: 20px;">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <span style="font-size: 24px;">⚠️</span>
+                    <div>
+                        <div style="font-weight: 700; font-size: 15px;">Smart Checkout Alert System</div>
+                        <div style="font-size: 11px; opacity: 0.7;">v1.5 | Sizing Conflict Detection</div>
+                    </div>
+                </div>
+                <div style="background: rgba(0, 179, 0, 0.2); color: #00ff00; padding: 6px 12px; border-radius: 4px; font-size: 11px; font-weight: 700; border: 1px solid #00ff00;">STABLE & ACTIVE</div>
+            </div>
+
+            <!-- MODULE 4: VIRTUAL ATELIER -->
+            <div class="feature-item" style="justify-content: space-between; padding: 20px;">
+                <div style="display: flex; align-items: center; gap: 15px;">
+                    <span style="font-size: 24px;">🎨</span>
+                    <div>
+                        <div style="font-weight: 700; font-size: 15px;">Virtual Atelier — AI Studio</div>
+                        <div style="font-size: 11px; opacity: 0.7;">v5.0 | Premium Compositing</div>
+                    </div>
+                </div>
+                <button onclick="window.open('atelier.html', '_blank')" style="background: var(--walmart-yellow); color: #333; border: none; padding: 8px 16px; border-radius: 6px; font-weight: 700; cursor: pointer; font-size: 12px;">Launch Studio</button>
+            </div>
+        </div>
+
+        <div class="product-key-box">
+
+            <div class="key-label">Official Software Activation Key</div>
+            <div class="key-string" id="key-text">WMT-AI-PRO-2026-SWAVE-8842-9910</div>
+            <div class="copy-hint" onclick="copyKey()">Click to copy key to clipboard</div>
+        </div>
+
+        <div class="seal">
+            OFFICIAL<br>INTEGRATION<br>2026
+        </div>
+
+        <div class="footer-note">
+            Licensed to: Walmart Inc. | Developer ID: SW-2026-KISHORE<br>
+            Protected by ShopWave Proprietary AI Licensing.
+        </div>
+    </div>
+
+    <script>
+        function copyKey() {
+            const key = document.getElementById('key-text').innerText;
+            navigator.clipboard.writeText(key);
+            alert("Software Product Key copied! Ready for Walmart installation.");
+        }
+    </script>
+</body>
+</html>

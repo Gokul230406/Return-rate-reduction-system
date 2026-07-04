@@ -1,0 +1,1389 @@
+{
+  "users": {
+    "myaccount@gmail.com": {
+      "email": "myaccount@gmail.com",
+      "name": "myaccount",
+      "measurement": {
+        "timestamp": "2026-04-28T05:12:57.840811",
+        "measurements_cm": {
+          "height_cm": 180.0,
+          "shoulder_width_cm": 44.400324577078926,
+          "chest_est_cm": 124.32090881582094,
+          "waist_est_cm": 63.96257573677552,
+          "hip_est_cm": 85.2834343157007,
+          "arm_length_left_cm": 52.23160835654147,
+          "arm_length_right_cm": 52.78130797076706,
+          "leg_length_left_cm": 86.93541045204987,
+          "leg_length_right_cm": 82.3962175313403,
+          "torso_length_cm": 61.980475316976936,
+          "inseam_cm": 86.71652527210837,
+          "scale_factor": 0.46272493573264784,
+          "pixel_height": 389,
+          "confidence": 86.48707619222223,
+          "size_suggestion": "XXL"
+        },
+        "size_suggestion": "XXL"
+      }
+    },
+    "kishorekichu2705@gmail.com": {
+      "email": "kishorekichu2705@gmail.com",
+      "name": "kishorekichu2705",
+      "measurement": {
+        "timestamp": "2026-04-28T05:12:57.840811",
+        "measurements_cm": {
+          "height_cm": 180.0,
+          "shoulder_width_cm": 44.400324577078926,
+          "chest_est_cm": 124.32090881582094,
+          "waist_est_cm": 63.96257573677552,
+          "hip_est_cm": 85.2834343157007,
+          "arm_length_left_cm": 52.23160835654147,
+          "arm_length_right_cm": 52.78130797076706,
+          "leg_length_left_cm": 86.93541045204987,
+          "leg_length_right_cm": 82.3962175313403,
+          "torso_length_cm": 61.980475316976936,
+          "inseam_cm": 86.71652527210837,
+          "scale_factor": 0.46272493573264784,
+          "pixel_height": 389,
+          "confidence": 86.48707619222223,
+          "size_suggestion": "XXL"
+        },
+        "size_suggestion": "XXL"
+      }
+    },
+    "123": {
+      "email": "123",
+      "name": "123"
+    },
+    "admin@walmart.com": {
+      "email": "admin@walmart.com",
+      "name": "admin"
+    },
+    "admin@shopwave.com": {
+      "email": "admin@shopwave.com",
+      "name": "admin"
+    },
+    "vignesh@gmail.com": {
+      "email": "vignesh@gmail.com",
+      "name": "vignesh",
+      "measurement": {
+        "timestamp": "2026-04-29T21:50:05.684114",
+        "measurements_cm": {
+          "height_cm": 172.0,
+          "shoulder_width_cm": 40.07742421805343,
+          "chest_est_cm": 112.21678781054959,
+          "waist_est_cm": 50.66697940393275,
+          "hip_est_cm": 67.555972538577,
+          "arm_length_left_cm": 61.836640422656195,
+          "arm_length_right_cm": 60.90870471135027,
+          "leg_length_left_cm": 76.88805395365729,
+          "leg_length_right_cm": 78.93101986912131,
+          "torso_length_cm": 65.19076258043296,
+          "inseam_cm": 76.64043726057476,
+          "scale_factor": 0.46112600536193027,
+          "pixel_height": 373,
+          "confidence": 88.94495257591242,
+          "size_suggestion": "XL"
+        },
+        "size_suggestion": "XL"
+      }
+    }
+  },
+  "carts": {
+    "kishorekichu2705@gmail.com": [
+      {
+        "id": 1,
+        "name": "George Men's Classic Pique Polo Shirt, S-3XL",
+        "price": 1200,
+        "imageUrl": "assets/images/polo.png",
+        "size": "XL"
+      }
+    ]
+  },
+  "orders": [
+    {
+      "email": "Anonymous",
+      "items": [
+        {
+          "id": 2,
+          "name": "Louis Philippe Men's Formal Solid Shirt",
+          "price": 1800,
+          "imageUrl": "assets/images/louisphilippe.png",
+          "size": "S"
+        }
+      ],
+      "total": 1944.0000000000002,
+      "method": "card",
+      "timestamp": "2026-04-28T03:51:18.247153"
+    },
+    {
+      "email": "kishorekichu2705@gmail.com",
+      "items": [
+        {
+          "id": 3,
+          "imageUrl": "assets/images/dress.png",
+          "name": "Time and Tru Women's Flutter Sleeve Summer Dress",
+          "price": 1600,
+          "size": "XS"
+        },
+        {
+          "id": 4,
+          "name": "Athletic Works Men's Fleece Pullover Hoodie",
+          "price": 1200,
+          "imageUrl": "assets/images/hoodie.png",
+          "size": "2XL"
+        }
+      ],
+      "total": 1296,
+      "method": "upi",
+      "timestamp": "2026-04-28T06:15:29.670159"
+    },
+    {
+      "email": "kishorekichu2705@gmail.com",
+      "items": [
+        {
+          "id": 1,
+          "imageUrl": "assets/images/polo.png",
+          "name": "George Men's Classic Pique Polo Shirt, S-3XL",
+          "price": 1200,
+          "size": "2XL"
+        },
+        {
+          "id": 2,
+          "imageUrl": "assets/images/louisphilippe.png",
+          "name": "Louis Philippe Men's Formal Solid Shirt",
+          "price": 1800,
+          "size": "42"
+        },
+        {
+          "id": 6,
+          "imageUrl": "assets/images/peter_england_shirt.png",
+          "name": "Peter England Men's Checked Casual Shirt",
+          "price": 1500,
+          "size": "44+"
+        }
+      ],
+      "total": 0,
+      "method": "cod",
+      "timestamp": "2026-04-28T12:48:32.050508"
+    }
+  ],
+  "reviews": {
+    "1": [
+      {
+        "user": "Joseph L.",
+        "rating": 4,
+        "text": "Great material! Would buy again.",
+        "timestamp": "2025-12-08T04:23:21.541181"
+      },
+      {
+        "user": "Michael C.",
+        "rating": 5,
+        "text": "Great style! Exceeded expectations.",
+        "timestamp": "2025-06-03T04:23:21.541181"
+      },
+      {
+        "user": "Emily M.",
+        "rating": 4,
+        "text": "Excellent fabric! Exceeded expectations.",
+        "timestamp": "2025-12-19T04:23:21.541181"
+      },
+      {
+        "user": "Emily E.",
+        "rating": 4,
+        "text": "Perfect color! Highly recommended!",
+        "timestamp": "2025-05-23T04:23:21.541181"
+      },
+      {
+        "user": "Nicholas N.",
+        "rating": 4,
+        "text": "Excellent quality! Would buy again.",
+        "timestamp": "2025-12-07T04:23:21.541181"
+      },
+      {
+        "user": "Megan I.",
+        "rating": 5,
+        "text": "Perfect fabric! Would buy again.",
+        "timestamp": "2025-09-02T04:23:21.541181"
+      },
+      {
+        "user": "Amanda A.",
+        "rating": 2,
+        "text": "Terrible material. Color faded instantly.",
+        "timestamp": "2025-05-25T04:23:21.541181"
+      },
+      {
+        "user": "Tyler O.",
+        "rating": 5,
+        "text": "Great material! Very satisfied.",
+        "timestamp": "2025-11-02T04:23:21.541181"
+      },
+      {
+        "user": "Emily O.",
+        "rating": 1,
+        "text": "Awful fit. Sizing is completely wrong.",
+        "timestamp": "2025-10-12T04:23:21.541181"
+      },
+      {
+        "user": "Nicholas G.",
+        "rating": 1,
+        "text": "Terrible quality. Color faded instantly.",
+        "timestamp": "2025-05-20T04:23:21.541181"
+      },
+      {
+        "user": "Joseph V.",
+        "rating": 4,
+        "text": "Amazing color! Exceeded expectations.",
+        "timestamp": "2026-03-04T04:23:21.541181"
+      },
+      {
+        "user": "Lauren A.",
+        "rating": 1,
+        "text": "Bad fabric. Stitching came apart.",
+        "timestamp": "2025-12-23T04:23:21.541181"
+      },
+      {
+        "user": "Lauren V.",
+        "rating": 2,
+        "text": "Bad material. Shrank after one wash.",
+        "timestamp": "2025-06-25T04:23:21.541181"
+      },
+      {
+        "user": "Tyler G.",
+        "rating": 3,
+        "text": "It is okay. The color is fine, but not the best.",
+        "timestamp": "2026-03-25T04:23:21.541181"
+      },
+      {
+        "user": "Jessica A.",
+        "rating": 3,
+        "text": "It is okay. The fabric is fine, but not the best.",
+        "timestamp": "2025-05-26T04:23:21.541181"
+      },
+      {
+        "user": "Matthew C.",
+        "rating": 1,
+        "text": "Terrible design. Very uncomfortable material.",
+        "timestamp": "2026-01-21T04:23:21.541181"
+      },
+      {
+        "user": "Amanda B.",
+        "rating": 3,
+        "text": "It is okay. The quality is fine, but not the best.",
+        "timestamp": "2026-04-13T04:23:21.541181"
+      },
+      {
+        "user": "Michael S.",
+        "rating": 5,
+        "text": "Great material! Highly recommended!",
+        "timestamp": "2026-01-12T04:23:21.541181"
+      },
+      {
+        "user": "Joshua G.",
+        "rating": 5,
+        "text": "Perfect material! Highly recommended!",
+        "timestamp": "2025-10-07T04:23:21.541181"
+      },
+      {
+        "user": "Nicholas H.",
+        "rating": 1,
+        "text": "Bad design. Waste of money.",
+        "timestamp": "2025-11-14T04:23:21.541181"
+      },
+      {
+        "user": "Jessica R.",
+        "rating": 2,
+        "text": "Terrible fabric. Shrank after one wash.",
+        "timestamp": "2025-05-09T04:23:21.541181"
+      },
+      {
+        "user": "Daniel Y.",
+        "rating": 3,
+        "text": "It is okay. The fit is fine, but not the best.",
+        "timestamp": "2025-07-03T04:23:21.541181"
+      },
+      {
+        "user": "Hannah F.",
+        "rating": 5,
+        "text": "Great material! Highly recommended!",
+        "timestamp": "2026-04-20T04:23:21.541181"
+      },
+      {
+        "user": "Andrew M.",
+        "rating": 5,
+        "text": "Excellent fit! Highly recommended!",
+        "timestamp": "2025-06-02T04:23:21.541181"
+      },
+      {
+        "user": "Nicholas S.",
+        "rating": 5,
+        "text": "Great design! Highly recommended!",
+        "timestamp": "2025-08-24T04:23:21.541181"
+      },
+      {
+        "user": "Sarah I.",
+        "rating": 4,
+        "text": "Fantastic fabric! Very satisfied.",
+        "timestamp": "2025-05-17T04:23:21.541181"
+      },
+      {
+        "user": "Hannah I.",
+        "rating": 3,
+        "text": "It is okay. The style is fine, but not the best.",
+        "timestamp": "2025-12-08T04:23:21.541181"
+      },
+      {
+        "user": "Joshua A.",
+        "rating": 4,
+        "text": "Amazing fit! Highly recommended!",
+        "timestamp": "2025-12-26T04:23:21.541181"
+      },
+      {
+        "user": "vignesh@gmail.com",
+        "text": "hi",
+        "rating": 5,
+        "timestamp": "2026-04-29T21:55:25.281894"
+      }
+    ],
+    "2": [
+      {
+        "user": "Joshua G.",
+        "rating": 5,
+        "text": "Great fit! Exceeded expectations.",
+        "timestamp": "2025-04-29T04:23:21.541181"
+      },
+      {
+        "user": "Christopher B.",
+        "rating": 3,
+        "text": "It is okay. The fabric is fine, but not the best.",
+        "timestamp": "2025-09-18T04:23:21.541181"
+      },
+      {
+        "user": "Nicholas P.",
+        "rating": 5,
+        "text": "Amazing fit! Would buy again.",
+        "timestamp": "2025-05-15T04:23:21.541181"
+      },
+      {
+        "user": "Hannah W.",
+        "rating": 1,
+        "text": "Poor fabric. Sizing is completely wrong.",
+        "timestamp": "2025-12-29T04:23:21.541181"
+      },
+      {
+        "user": "Hannah J.",
+        "rating": 3,
+        "text": "It is okay. The fabric is fine, but not the best.",
+        "timestamp": "2026-01-03T04:23:21.541181"
+      },
+      {
+        "user": "Brittany V.",
+        "rating": 5,
+        "text": "Excellent quality! Exceeded expectations.",
+        "timestamp": "2025-07-16T04:23:21.541181"
+      },
+      {
+        "user": "Joseph V.",
+        "rating": 3,
+        "text": "It is okay. The design is fine, but not the best.",
+        "timestamp": "2026-02-16T04:23:21.541181"
+      },
+      {
+        "user": "Matthew A.",
+        "rating": 1,
+        "text": "Bad quality. Very uncomfortable material.",
+        "timestamp": "2025-05-11T04:23:21.541181"
+      },
+      {
+        "user": "Megan M.",
+        "rating": 5,
+        "text": "Great material! Very satisfied.",
+        "timestamp": "2026-01-17T04:23:21.541181"
+      },
+      {
+        "user": "Andrew H.",
+        "rating": 2,
+        "text": "Poor fit. Very uncomfortable material.",
+        "timestamp": "2025-09-15T04:23:21.541181"
+      },
+      {
+        "user": "Joseph Y.",
+        "rating": 4,
+        "text": "Perfect design! Very satisfied.",
+        "timestamp": "2025-08-22T04:23:21.541181"
+      },
+      {
+        "user": "Michael B.",
+        "rating": 2,
+        "text": "Awful fabric. Color faded instantly.",
+        "timestamp": "2025-11-18T04:23:21.541181"
+      },
+      {
+        "user": "Emily T.",
+        "rating": 4,
+        "text": "Excellent material! Exceeded expectations.",
+        "timestamp": "2025-11-05T04:23:21.541181"
+      },
+      {
+        "user": "Andrew E.",
+        "rating": 5,
+        "text": "Amazing style! Very satisfied.",
+        "timestamp": "2025-09-10T04:23:21.541181"
+      },
+      {
+        "user": "Joseph I.",
+        "rating": 5,
+        "text": "Perfect material! Exceeded expectations.",
+        "timestamp": "2025-12-12T04:23:21.541181"
+      },
+      {
+        "user": "Joshua O.",
+        "rating": 5,
+        "text": "Amazing material! Very satisfied.",
+        "timestamp": "2025-11-26T04:23:21.541181"
+      },
+      {
+        "user": "Christopher L.",
+        "rating": 2,
+        "text": "Bad style. Sizing is completely wrong.",
+        "timestamp": "2026-04-22T04:23:21.541181"
+      },
+      {
+        "user": "Brittany G.",
+        "rating": 4,
+        "text": "Amazing quality! Highly recommended!",
+        "timestamp": "2025-05-29T04:23:21.541181"
+      },
+      {
+        "user": "Amanda H.",
+        "rating": 3,
+        "text": "It is okay. The material is fine, but not the best.",
+        "timestamp": "2025-11-07T04:23:21.541181"
+      },
+      {
+        "user": "Lauren C.",
+        "rating": 5,
+        "text": "Great fit! Exceeded expectations.",
+        "timestamp": "2026-04-25T04:23:21.541181"
+      },
+      {
+        "user": "Jessica R.",
+        "rating": 3,
+        "text": "It is okay. The quality is fine, but not the best.",
+        "timestamp": "2026-02-21T04:23:21.541181"
+      },
+      {
+        "user": "Lauren M.",
+        "rating": 5,
+        "text": "Excellent style! Highly recommended!",
+        "timestamp": "2026-02-02T04:23:21.541181"
+      },
+      {
+        "user": "Lauren Z.",
+        "rating": 4,
+        "text": "Excellent color! Exceeded expectations.",
+        "timestamp": "2026-04-09T04:23:21.541181"
+      },
+      {
+        "user": "Daniel R.",
+        "rating": 5,
+        "text": "Amazing quality! Exceeded expectations.",
+        "timestamp": "2026-04-05T04:23:21.541181"
+      },
+      {
+        "user": "Sarah A.",
+        "rating": 4,
+        "text": "Excellent design! Highly recommended!",
+        "timestamp": "2025-06-02T04:23:21.541181"
+      },
+      {
+        "user": "Jacob R.",
+        "rating": 1,
+        "text": "Bad quality. Color faded instantly.",
+        "timestamp": "2025-05-13T04:23:21.541181"
+      },
+      {
+        "user": "Daniel B.",
+        "rating": 1,
+        "text": "Poor style. Color faded instantly.",
+        "timestamp": "2025-07-18T04:23:21.541181"
+      },
+      {
+        "user": "Megan C.",
+        "rating": 2,
+        "text": "Terrible fit. Do not buy this.",
+        "timestamp": "2026-01-29T04:23:21.541181"
+      }
+    ],
+    "3": [
+      {
+        "user": "Matthew S.",
+        "rating": 5,
+        "text": "Perfect fabric! Highly recommended!",
+        "timestamp": "2025-08-11T04:23:21.541181"
+      },
+      {
+        "user": "Lauren M.",
+        "rating": 1,
+        "text": "Poor fabric. Waste of money.",
+        "timestamp": "2025-05-17T04:23:21.541181"
+      },
+      {
+        "user": "Christopher T.",
+        "rating": 4,
+        "text": "Great color! Exceeded expectations.",
+        "timestamp": "2025-11-28T04:23:21.541181"
+      },
+      {
+        "user": "Joshua M.",
+        "rating": 5,
+        "text": "Great design! Exceeded expectations.",
+        "timestamp": "2025-06-08T04:23:21.541181"
+      },
+      {
+        "user": "Hannah M.",
+        "rating": 4,
+        "text": "Perfect quality! Would buy again.",
+        "timestamp": "2025-11-21T04:23:21.541181"
+      },
+      {
+        "user": "Joshua I.",
+        "rating": 2,
+        "text": "Disappointing design. Stitching came apart.",
+        "timestamp": "2026-04-03T04:23:21.541181"
+      },
+      {
+        "user": "Sarah W.",
+        "rating": 5,
+        "text": "Fantastic design! Very satisfied.",
+        "timestamp": "2026-02-22T04:23:21.541181"
+      },
+      {
+        "user": "Tyler T.",
+        "rating": 2,
+        "text": "Terrible fit. Very uncomfortable material.",
+        "timestamp": "2025-05-05T04:23:21.541181"
+      },
+      {
+        "user": "Hannah C.",
+        "rating": 4,
+        "text": "Great material! Would buy again.",
+        "timestamp": "2025-06-13T04:23:21.541181"
+      },
+      {
+        "user": "Andrew P.",
+        "rating": 3,
+        "text": "It is okay. The style is fine, but not the best.",
+        "timestamp": "2026-02-23T04:23:21.541181"
+      },
+      {
+        "user": "Jessica O.",
+        "rating": 5,
+        "text": "Perfect fabric! Very satisfied.",
+        "timestamp": "2025-08-18T04:23:21.541181"
+      },
+      {
+        "user": "Matthew M.",
+        "rating": 2,
+        "text": "Poor design. Waste of money.",
+        "timestamp": "2025-04-28T04:23:21.541181"
+      },
+      {
+        "user": "Christopher F.",
+        "rating": 4,
+        "text": "Amazing color! Very satisfied.",
+        "timestamp": "2025-11-16T04:23:21.541181"
+      },
+      {
+        "user": "Brittany P.",
+        "rating": 4,
+        "text": "Fantastic fit! Highly recommended!",
+        "timestamp": "2025-09-01T04:23:21.541181"
+      },
+      {
+        "user": "Ashley Z.",
+        "rating": 3,
+        "text": "It is okay. The fit is fine, but not the best.",
+        "timestamp": "2025-07-20T04:23:21.541181"
+      },
+      {
+        "user": "Ashley G.",
+        "rating": 3,
+        "text": "It is okay. The fit is fine, but not the best.",
+        "timestamp": "2026-04-27T04:23:21.541181"
+      },
+      {
+        "user": "Ashley L.",
+        "rating": 2,
+        "text": "Poor fit. Color faded instantly.",
+        "timestamp": "2025-12-29T04:23:21.541181"
+      },
+      {
+        "user": "Andrew F.",
+        "rating": 5,
+        "text": "Great color! Would buy again.",
+        "timestamp": "2026-02-04T04:23:21.541181"
+      },
+      {
+        "user": "Samantha O.",
+        "rating": 5,
+        "text": "Perfect material! Very satisfied.",
+        "timestamp": "2025-10-02T04:23:21.541181"
+      },
+      {
+        "user": "Amanda I.",
+        "rating": 1,
+        "text": "Disappointing fabric. Do not buy this.",
+        "timestamp": "2025-08-17T04:23:21.541181"
+      },
+      {
+        "user": "Daniel I.",
+        "rating": 4,
+        "text": "Amazing design! Very satisfied.",
+        "timestamp": "2025-08-24T04:23:21.541181"
+      },
+      {
+        "user": "Samantha J.",
+        "rating": 3,
+        "text": "It is okay. The quality is fine, but not the best.",
+        "timestamp": "2025-07-09T04:23:21.541181"
+      },
+      {
+        "user": "Tyler C.",
+        "rating": 2,
+        "text": "Bad design. Shrank after one wash.",
+        "timestamp": "2025-07-19T04:23:21.541181"
+      },
+      {
+        "user": "Sarah I.",
+        "rating": 4,
+        "text": "Great design! Very satisfied.",
+        "timestamp": "2025-06-26T04:23:21.541181"
+      },
+      {
+        "user": "Andrew M.",
+        "rating": 5,
+        "text": "Excellent fabric! Would buy again.",
+        "timestamp": "2026-03-06T04:23:21.541181"
+      },
+      {
+        "user": "Christopher D.",
+        "rating": 3,
+        "text": "It is okay. The fit is fine, but not the best.",
+        "timestamp": "2025-11-01T04:23:21.541181"
+      },
+      {
+        "user": "Samantha S.",
+        "rating": 2,
+        "text": "Bad quality. Very uncomfortable material.",
+        "timestamp": "2025-08-20T04:23:21.541181"
+      },
+      {
+        "user": "Nicholas G.",
+        "rating": 5,
+        "text": "Fantastic style! Very satisfied.",
+        "timestamp": "2025-08-31T04:23:21.541181"
+      }
+    ],
+    "4": [
+      {
+        "user": "Nicholas B.",
+        "rating": 5,
+        "text": "Perfect fit! Would buy again.",
+        "timestamp": "2025-09-17T04:23:21.541181"
+      },
+      {
+        "user": "Lauren L.",
+        "rating": 5,
+        "text": "Perfect color! Very satisfied.",
+        "timestamp": "2026-03-13T04:23:21.541181"
+      },
+      {
+        "user": "Emily Y.",
+        "rating": 2,
+        "text": "Poor fabric. Color faded instantly.",
+        "timestamp": "2025-10-24T04:23:21.541181"
+      },
+      {
+        "user": "Andrew F.",
+        "rating": 2,
+        "text": "Bad color. Color faded instantly.",
+        "timestamp": "2025-09-06T04:23:21.541181"
+      },
+      {
+        "user": "Joseph F.",
+        "rating": 1,
+        "text": "Disappointing quality. Very uncomfortable material.",
+        "timestamp": "2025-12-30T04:23:21.541181"
+      },
+      {
+        "user": "Lauren E.",
+        "rating": 4,
+        "text": "Excellent quality! Very satisfied.",
+        "timestamp": "2026-03-22T04:23:21.541181"
+      },
+      {
+        "user": "Joshua N.",
+        "rating": 3,
+        "text": "It is okay. The fit is fine, but not the best.",
+        "timestamp": "2026-02-27T04:23:21.541181"
+      },
+      {
+        "user": "Emily M.",
+        "rating": 5,
+        "text": "Excellent style! Very satisfied.",
+        "timestamp": "2025-09-27T04:23:21.541181"
+      },
+      {
+        "user": "Jacob N.",
+        "rating": 2,
+        "text": "Poor material. Do not buy this.",
+        "timestamp": "2026-01-08T04:23:21.541181"
+      },
+      {
+        "user": "Michael Z.",
+        "rating": 1,
+        "text": "Awful fit. Stitching came apart.",
+        "timestamp": "2026-02-05T04:23:21.541181"
+      },
+      {
+        "user": "Joseph G.",
+        "rating": 2,
+        "text": "Awful fit. Color faded instantly.",
+        "timestamp": "2025-10-02T04:23:21.541181"
+      },
+      {
+        "user": "Ashley R.",
+        "rating": 5,
+        "text": "Great color! Very satisfied.",
+        "timestamp": "2025-06-08T04:23:21.541181"
+      },
+      {
+        "user": "Brittany F.",
+        "rating": 3,
+        "text": "It is okay. The quality is fine, but not the best.",
+        "timestamp": "2025-09-23T04:23:21.541181"
+      },
+      {
+        "user": "Samantha W.",
+        "rating": 5,
+        "text": "Perfect fit! Exceeded expectations.",
+        "timestamp": "2025-08-25T04:23:21.541181"
+      },
+      {
+        "user": "Ashley V.",
+        "rating": 4,
+        "text": "Excellent quality! Exceeded expectations.",
+        "timestamp": "2025-07-05T04:23:21.541181"
+      },
+      {
+        "user": "Hannah H.",
+        "rating": 4,
+        "text": "Great fabric! Exceeded expectations.",
+        "timestamp": "2025-07-08T04:23:21.541181"
+      },
+      {
+        "user": "Tyler H.",
+        "rating": 4,
+        "text": "Fantastic style! Very satisfied.",
+        "timestamp": "2025-11-05T04:23:21.541181"
+      },
+      {
+        "user": "Nicholas Z.",
+        "rating": 3,
+        "text": "It is okay. The fit is fine, but not the best.",
+        "timestamp": "2025-05-07T04:23:21.541181"
+      },
+      {
+        "user": "Lauren L.",
+        "rating": 3,
+        "text": "It is okay. The color is fine, but not the best.",
+        "timestamp": "2026-04-15T04:23:21.541181"
+      },
+      {
+        "user": "Megan L.",
+        "rating": 5,
+        "text": "Great fabric! Would buy again.",
+        "timestamp": "2025-07-05T04:23:21.541181"
+      },
+      {
+        "user": "Michael H.",
+        "rating": 3,
+        "text": "It is okay. The design is fine, but not the best.",
+        "timestamp": "2025-11-19T04:23:21.541181"
+      },
+      {
+        "user": "Jessica S.",
+        "rating": 1,
+        "text": "Terrible quality. Sizing is completely wrong.",
+        "timestamp": "2025-11-25T04:23:21.541181"
+      },
+      {
+        "user": "Tyler F.",
+        "rating": 5,
+        "text": "Fantastic color! Very satisfied.",
+        "timestamp": "2026-03-18T04:23:21.541181"
+      },
+      {
+        "user": "Amanda W.",
+        "rating": 4,
+        "text": "Great design! Very satisfied.",
+        "timestamp": "2025-09-26T04:23:21.541181"
+      },
+      {
+        "user": "Nicholas W.",
+        "rating": 1,
+        "text": "Terrible style. Color faded instantly.",
+        "timestamp": "2025-08-27T04:23:21.541181"
+      },
+      {
+        "user": "Daniel S.",
+        "rating": 5,
+        "text": "Perfect material! Very satisfied.",
+        "timestamp": "2025-12-19T04:23:21.541181"
+      },
+      {
+        "user": "Hannah O.",
+        "rating": 5,
+        "text": "Perfect material! Exceeded expectations.",
+        "timestamp": "2025-06-22T04:23:21.541181"
+      },
+      {
+        "user": "Matthew A.",
+        "rating": 5,
+        "text": "Great fabric! Highly recommended!",
+        "timestamp": "2025-07-26T04:23:21.541181"
+      }
+    ],
+    "5": [
+      {
+        "user": "Hannah C.",
+        "rating": 4,
+        "text": "Amazing color! Would buy again.",
+        "timestamp": "2026-01-21T04:23:21.541181"
+      },
+      {
+        "user": "Ashley O.",
+        "rating": 4,
+        "text": "Perfect style! Very satisfied.",
+        "timestamp": "2025-10-06T04:23:21.541181"
+      },
+      {
+        "user": "Hannah R.",
+        "rating": 5,
+        "text": "Perfect quality! Exceeded expectations.",
+        "timestamp": "2026-01-08T04:23:21.541181"
+      },
+      {
+        "user": "Christopher W.",
+        "rating": 1,
+        "text": "Disappointing fabric. Waste of money.",
+        "timestamp": "2025-08-26T04:23:21.541181"
+      },
+      {
+        "user": "Samantha D.",
+        "rating": 1,
+        "text": "Poor style. Waste of money.",
+        "timestamp": "2025-07-19T04:23:21.541181"
+      },
+      {
+        "user": "Christopher V.",
+        "rating": 4,
+        "text": "Excellent color! Highly recommended!",
+        "timestamp": "2026-03-07T04:23:21.541181"
+      },
+      {
+        "user": "Michael W.",
+        "rating": 3,
+        "text": "It is okay. The fabric is fine, but not the best.",
+        "timestamp": "2025-11-06T04:23:21.541181"
+      },
+      {
+        "user": "Lauren Z.",
+        "rating": 5,
+        "text": "Perfect fabric! Very satisfied.",
+        "timestamp": "2025-12-22T04:23:21.541181"
+      },
+      {
+        "user": "Andrew M.",
+        "rating": 2,
+        "text": "Poor color. Shrank after one wash.",
+        "timestamp": "2025-12-28T04:23:21.541181"
+      },
+      {
+        "user": "Lauren N.",
+        "rating": 5,
+        "text": "Amazing design! Would buy again.",
+        "timestamp": "2026-02-12T04:23:21.541181"
+      },
+      {
+        "user": "Joseph S.",
+        "rating": 5,
+        "text": "Great material! Highly recommended!",
+        "timestamp": "2026-01-27T04:23:21.541181"
+      },
+      {
+        "user": "Joshua Y.",
+        "rating": 1,
+        "text": "Awful fabric. Shrank after one wash.",
+        "timestamp": "2026-04-02T04:23:21.541181"
+      },
+      {
+        "user": "Samantha P.",
+        "rating": 4,
+        "text": "Excellent design! Very satisfied.",
+        "timestamp": "2025-12-21T04:23:21.541181"
+      },
+      {
+        "user": "Sarah L.",
+        "rating": 5,
+        "text": "Fantastic fabric! Very satisfied.",
+        "timestamp": "2026-04-15T04:23:21.541181"
+      },
+      {
+        "user": "Samantha E.",
+        "rating": 3,
+        "text": "It is okay. The material is fine, but not the best.",
+        "timestamp": "2025-05-16T04:23:21.541181"
+      },
+      {
+        "user": "Matthew K.",
+        "rating": 2,
+        "text": "Disappointing material. Shrank after one wash.",
+        "timestamp": "2025-09-05T04:23:21.541181"
+      },
+      {
+        "user": "Lauren P.",
+        "rating": 4,
+        "text": "Fantastic fabric! Would buy again.",
+        "timestamp": "2025-09-04T04:23:21.541181"
+      },
+      {
+        "user": "Nicholas C.",
+        "rating": 3,
+        "text": "It is okay. The color is fine, but not the best.",
+        "timestamp": "2025-10-22T04:23:21.541181"
+      },
+      {
+        "user": "Jacob I.",
+        "rating": 3,
+        "text": "It is okay. The design is fine, but not the best.",
+        "timestamp": "2025-08-17T04:23:21.541181"
+      },
+      {
+        "user": "Matthew K.",
+        "rating": 5,
+        "text": "Fantastic color! Exceeded expectations.",
+        "timestamp": "2025-11-21T04:23:21.541181"
+      },
+      {
+        "user": "Megan I.",
+        "rating": 4,
+        "text": "Great color! Would buy again.",
+        "timestamp": "2025-05-14T04:23:21.541181"
+      },
+      {
+        "user": "Jacob S.",
+        "rating": 1,
+        "text": "Bad material. Shrank after one wash.",
+        "timestamp": "2025-05-05T04:23:21.541181"
+      },
+      {
+        "user": "Andrew M.",
+        "rating": 5,
+        "text": "Great quality! Highly recommended!",
+        "timestamp": "2025-11-26T04:23:21.541181"
+      },
+      {
+        "user": "Matthew E.",
+        "rating": 3,
+        "text": "It is okay. The style is fine, but not the best.",
+        "timestamp": "2026-03-20T04:23:21.541181"
+      },
+      {
+        "user": "Tyler C.",
+        "rating": 4,
+        "text": "Perfect style! Exceeded expectations.",
+        "timestamp": "2025-10-24T04:23:21.541181"
+      },
+      {
+        "user": "Joseph F.",
+        "rating": 2,
+        "text": "Disappointing quality. Very uncomfortable material.",
+        "timestamp": "2026-02-02T04:23:21.541181"
+      },
+      {
+        "user": "Megan A.",
+        "rating": 4,
+        "text": "Amazing color! Highly recommended!",
+        "timestamp": "2025-10-29T04:23:21.541181"
+      },
+      {
+        "user": "Christopher R.",
+        "rating": 1,
+        "text": "Bad quality. Waste of money.",
+        "timestamp": "2025-12-11T04:23:21.541181"
+      }
+    ],
+    "6": [
+      {
+        "user": "Brittany J.",
+        "rating": 1,
+        "text": "Awful design. Very uncomfortable material.",
+        "timestamp": "2025-05-26T04:38:51.657349"
+      },
+      {
+        "user": "Tyler T.",
+        "rating": 1,
+        "text": "Disappointing fabric. Do not buy this.",
+        "timestamp": "2025-09-27T04:38:51.657349"
+      },
+      {
+        "user": "Matthew Y.",
+        "rating": 1,
+        "text": "Disappointing quality. Do not buy this.",
+        "timestamp": "2025-09-19T04:38:51.657349"
+      },
+      {
+        "user": "Daniel S.",
+        "rating": 5,
+        "text": "Great fabric! Would buy again.",
+        "timestamp": "2025-09-04T04:38:51.657349"
+      },
+      {
+        "user": "Daniel S.",
+        "rating": 4,
+        "text": "Excellent style! Exceeded expectations.",
+        "timestamp": "2026-01-24T04:38:51.657349"
+      },
+      {
+        "user": "Emily V.",
+        "rating": 3,
+        "text": "It is okay. The color is fine, but not the best.",
+        "timestamp": "2026-04-19T04:38:51.657349"
+      },
+      {
+        "user": "Jacob F.",
+        "rating": 4,
+        "text": "Great quality! Exceeded expectations.",
+        "timestamp": "2025-05-30T04:38:51.657349"
+      },
+      {
+        "user": "Brittany R.",
+        "rating": 2,
+        "text": "Poor fabric. Very uncomfortable material.",
+        "timestamp": "2025-06-08T04:38:51.657349"
+      },
+      {
+        "user": "Emily F.",
+        "rating": 4,
+        "text": "Great design! Very satisfied.",
+        "timestamp": "2025-12-01T04:38:51.657349"
+      },
+      {
+        "user": "Sarah O.",
+        "rating": 5,
+        "text": "Excellent quality! Very satisfied.",
+        "timestamp": "2025-05-02T04:38:51.657349"
+      },
+      {
+        "user": "Ashley K.",
+        "rating": 4,
+        "text": "Amazing fit! Highly recommended!",
+        "timestamp": "2025-11-24T04:38:51.657349"
+      },
+      {
+        "user": "Jacob R.",
+        "rating": 2,
+        "text": "Bad fabric. Do not buy this.",
+        "timestamp": "2025-08-01T04:38:51.657349"
+      },
+      {
+        "user": "Ashley G.",
+        "rating": 4,
+        "text": "Great fit! Very satisfied.",
+        "timestamp": "2025-07-30T04:38:51.657349"
+      },
+      {
+        "user": "Christopher H.",
+        "rating": 1,
+        "text": "Poor quality. Stitching came apart.",
+        "timestamp": "2025-10-15T04:38:51.657349"
+      },
+      {
+        "user": "Brittany F.",
+        "rating": 2,
+        "text": "Poor color. Waste of money.",
+        "timestamp": "2025-09-05T04:38:51.657349"
+      },
+      {
+        "user": "Megan G.",
+        "rating": 4,
+        "text": "Fantastic style! Highly recommended!",
+        "timestamp": "2025-06-04T04:38:51.657349"
+      },
+      {
+        "user": "Brittany S.",
+        "rating": 4,
+        "text": "Perfect color! Very satisfied.",
+        "timestamp": "2025-05-15T04:38:51.657349"
+      },
+      {
+        "user": "Michael G.",
+        "rating": 1,
+        "text": "Bad style. Stitching came apart.",
+        "timestamp": "2026-02-18T04:38:51.657349"
+      },
+      {
+        "user": "Daniel H.",
+        "rating": 4,
+        "text": "Perfect material! Very satisfied.",
+        "timestamp": "2025-11-16T04:38:51.657349"
+      },
+      {
+        "user": "Megan F.",
+        "rating": 5,
+        "text": "Excellent material! Highly recommended!",
+        "timestamp": "2025-07-15T04:38:51.657349"
+      },
+      {
+        "user": "Jessica C.",
+        "rating": 3,
+        "text": "It is okay. The fabric is fine, but not the best.",
+        "timestamp": "2025-06-30T04:38:51.657349"
+      },
+      {
+        "user": "Lauren Z.",
+        "rating": 3,
+        "text": "It is okay. The style is fine, but not the best.",
+        "timestamp": "2026-03-18T04:38:51.657349"
+      },
+      {
+        "user": "Hannah O.",
+        "rating": 4,
+        "text": "Great fit! Exceeded expectations.",
+        "timestamp": "2025-06-01T04:38:51.657349"
+      },
+      {
+        "user": "Emily O.",
+        "rating": 4,
+        "text": "Fantastic style! Highly recommended!",
+        "timestamp": "2026-01-14T04:38:51.657349"
+      },
+      {
+        "user": "Lauren J.",
+        "rating": 3,
+        "text": "It is okay. The design is fine, but not the best.",
+        "timestamp": "2025-08-02T04:38:51.657349"
+      },
+      {
+        "user": "Jacob R.",
+        "rating": 5,
+        "text": "Fantastic fit! Exceeded expectations.",
+        "timestamp": "2025-12-26T04:38:51.657349"
+      },
+      {
+        "user": "Tyler O.",
+        "rating": 4,
+        "text": "Perfect color! Would buy again.",
+        "timestamp": "2025-09-17T04:38:51.657349"
+      },
+      {
+        "user": "Joshua W.",
+        "rating": 3,
+        "text": "It is okay. The color is fine, but not the best.",
+        "timestamp": "2026-02-14T04:38:51.657349"
+      }
+    ],
+    "7": [
+      {
+        "user": "Christopher L.",
+        "rating": 4,
+        "text": "Great quality! Exceeded expectations.",
+        "timestamp": "2026-03-11T04:38:51.657349"
+      },
+      {
+        "user": "Nicholas N.",
+        "rating": 5,
+        "text": "Excellent quality! Exceeded expectations.",
+        "timestamp": "2026-01-17T04:38:51.657349"
+      },
+      {
+        "user": "Samantha Z.",
+        "rating": 5,
+        "text": "Great quality! Would buy again.",
+        "timestamp": "2025-07-04T04:38:51.657349"
+      },
+      {
+        "user": "Hannah W.",
+        "rating": 4,
+        "text": "Great color! Exceeded expectations.",
+        "timestamp": "2025-07-06T04:38:51.657349"
+      },
+      {
+        "user": "Megan A.",
+        "rating": 2,
+        "text": "Poor fabric. Waste of money.",
+        "timestamp": "2026-04-18T04:38:51.657349"
+      },
+      {
+        "user": "Tyler R.",
+        "rating": 2,
+        "text": "Awful material. Color faded instantly.",
+        "timestamp": "2025-06-01T04:38:51.657349"
+      },
+      {
+        "user": "Christopher D.",
+        "rating": 5,
+        "text": "Amazing fit! Highly recommended!",
+        "timestamp": "2026-04-07T04:38:51.657349"
+      },
+      {
+        "user": "Christopher H.",
+        "rating": 3,
+        "text": "It is okay. The style is fine, but not the best.",
+        "timestamp": "2025-06-21T04:38:51.657349"
+      },
+      {
+        "user": "Emily I.",
+        "rating": 5,
+        "text": "Perfect fabric! Very satisfied.",
+        "timestamp": "2025-06-30T04:38:51.657349"
+      },
+      {
+        "user": "Amanda L.",
+        "rating": 2,
+        "text": "Disappointing fit. Waste of money.",
+        "timestamp": "2025-11-10T04:38:51.657349"
+      },
+      {
+        "user": "Lauren C.",
+        "rating": 2,
+        "text": "Bad style. Sizing is completely wrong.",
+        "timestamp": "2025-07-09T04:38:51.657349"
+      },
+      {
+        "user": "Brittany J.",
+        "rating": 3,
+        "text": "It is okay. The material is fine, but not the best.",
+        "timestamp": "2026-01-22T04:38:51.657349"
+      },
+      {
+        "user": "Samantha I.",
+        "rating": 4,
+        "text": "Fantastic quality! Exceeded expectations.",
+        "timestamp": "2025-12-24T04:38:51.657349"
+      },
+      {
+        "user": "Megan B.",
+        "rating": 5,
+        "text": "Excellent material! Highly recommended!",
+        "timestamp": "2026-03-02T04:38:51.657349"
+      },
+      {
+        "user": "Christopher S.",
+        "rating": 4,
+        "text": "Perfect quality! Highly recommended!",
+        "timestamp": "2025-08-05T04:38:51.657349"
+      },
+      {
+        "user": "Joseph J.",
+        "rating": 3,
+        "text": "It is okay. The design is fine, but not the best.",
+        "timestamp": "2025-09-08T04:38:51.657349"
+      },
+      {
+        "user": "Amanda J.",
+        "rating": 4,
+        "text": "Perfect color! Highly recommended!",
+        "timestamp": "2026-04-27T04:38:51.657349"
+      },
+      {
+        "user": "Michael O.",
+        "rating": 2,
+        "text": "Terrible design. Sizing is completely wrong.",
+        "timestamp": "2025-12-14T04:38:51.657349"
+      },
+      {
+        "user": "Lauren H.",
+        "rating": 5,
+        "text": "Fantastic fit! Would buy again.",
+        "timestamp": "2025-12-16T04:38:51.657349"
+      },
+      {
+        "user": "Tyler B.",
+        "rating": 4,
+        "text": "Excellent style! Would buy again.",
+        "timestamp": "2026-03-09T04:38:51.657349"
+      },
+      {
+        "user": "Andrew O.",
+        "rating": 2,
+        "text": "Awful quality. Shrank after one wash.",
+        "timestamp": "2025-09-14T04:38:51.657349"
+      },
+      {
+        "user": "Emily N.",
+        "rating": 1,
+        "text": "Awful fit. Waste of money.",
+        "timestamp": "2025-10-12T04:38:51.657349"
+      },
+      {
+        "user": "Nicholas A.",
+        "rating": 5,
+        "text": "Perfect style! Highly recommended!",
+        "timestamp": "2025-12-24T04:38:51.657349"
+      },
+      {
+        "user": "Amanda G.",
+        "rating": 4,
+        "text": "Excellent fabric! Very satisfied.",
+        "timestamp": "2025-11-04T04:38:51.657349"
+      },
+      {
+        "user": "Emily F.",
+        "rating": 3,
+        "text": "It is okay. The color is fine, but not the best.",
+        "timestamp": "2025-10-13T04:38:51.657349"
+      },
+      {
+        "user": "Emily V.",
+        "rating": 4,
+        "text": "Amazing design! Highly recommended!",
+        "timestamp": "2026-04-21T04:38:51.657349"
+      },
+      {
+        "user": "Tyler B.",
+        "rating": 3,
+        "text": "It is okay. The design is fine, but not the best.",
+        "timestamp": "2025-09-07T04:38:51.657349"
+      },
+      {
+        "user": "Tyler W.",
+        "rating": 2,
+        "text": "Awful color. Sizing is completely wrong.",
+        "timestamp": "2025-11-12T04:38:51.657349"
+      }
+    ]
+  },
+  "latest_measurement": {
+    "timestamp": "2026-04-29T21:50:05.684114",
+    "measurements_cm": {
+      "height_cm": 172.0,
+      "shoulder_width_cm": 40.07742421805343,
+      "chest_est_cm": 112.21678781054959,
+      "waist_est_cm": 50.66697940393275,
+      "hip_est_cm": 67.555972538577,
+      "arm_length_left_cm": 61.836640422656195,
+      "arm_length_right_cm": 60.90870471135027,
+      "leg_length_left_cm": 76.88805395365729,
+      "leg_length_right_cm": 78.93101986912131,
+      "torso_length_cm": 65.19076258043296,
+      "inseam_cm": 76.64043726057476,
+      "scale_factor": 0.46112600536193027,
+      "pixel_height": 373,
+      "confidence": 88.94495257591242,
+      "size_suggestion": "XL"
+    },
+    "size_suggestion": "XL"
+  }
+}

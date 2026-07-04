@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Walmart | Save Money. Live Better.</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ── WALMART NAVBAR ── -->
+<nav class="walmart-nav">
+  <div class="nav-container">
+    <div class="nav-left">
+      <div class="walmart-logo">
+        <svg viewBox="0 0 100 100" width="40" height="40" style="fill: #ffc220;">
+          <circle cx="50" cy="50" r="10" />
+          <rect x="45" y="10" width="10" height="30" rx="5" />
+          <rect x="45" y="60" width="10" height="30" rx="5" />
+          <rect x="10" y="45" width="30" height="10" rx="5" />
+          <rect x="60" y="45" width="30" height="10" rx="5" />
+          <rect x="20" y="20" width="10" height="25" rx="5" transform="rotate(-45 25 32)" />
+          <rect x="70" y="20" width="10" height="25" rx="5" transform="rotate(45 75 32)" />
+          <rect x="20" y="55" width="10" height="25" rx="5" transform="rotate(45 25 67)" />
+          <rect x="70" y="55" width="10" height="25" rx="5" transform="rotate(-45 75 67)" />
+        </svg>
+        <span class="logo-text">Walmart</span>
+      </div>
+      <div class="nav-dept-btn" onclick="toggleDeptMenu()">
+        <span>Departments</span>
+        <span class="arrow-down">▾</span>
+        <div id="dept-menu" class="dept-dropdown">
+          <div class="dept-item"><span>📱</span> Electronics</div>
+          <div class="dept-item"><span>🏠</span> Home & Furniture</div>
+          <div class="dept-item"><span>👗</span> Clothing & Shoes</div>
+          <div class="dept-item"><span>🚗</span> Auto & Tires</div>
+          <div class="dept-item"><span>🧸</span> Toys & Video Games</div>
+          <div class="dept-item"><span>🍎</span> Grocery</div>
+          <div class="dept-item"><span>💪</span> Health & Beauty</div>
+        </div>
+      </div>
+      <button class="nav-services-btn">
+        <span>Services</span>
+        <span class="arrow-down">▾</span>
+      </button>
+    </div>
+
+    <div class="nav-center">
+      <div class="search-bar">
+        <input type="text" placeholder="Search everything at Walmart online and in store" />
+        <button class="search-btn">🔍</button>
+      </div>
+    </div>
+
+    <div class="nav-right">
+      <div class="nav-item">
+        <span class="nav-sub">Reorder</span>
+        <span class="nav-main">My Items</span>
+      </div>
+      <div class="nav-item" onclick="openLoginModal()" style="cursor: pointer;">
+        <span class="nav-sub">Sign In</span>
+        <span class="nav-main">Account</span>
+      </div>
+      <div class="nav-cart" onclick="openCartModal()" style="cursor: pointer;">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count">0</span>
+        <span class="cart-price">₹0.00</span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- ── SECONDARY NAV ── -->
+<nav class="sub-nav">
+  <div class="nav-container">
+    <div class="sub-nav-links">
+      <a href="#">Groceries</a>
+      <a href="#">Electronics</a>
+      <a href="#">Home</a>
+      <a href="#">Clothing</a>
+      <a href="#">Auto</a>
+      <a href="#">Pharmacy</a>
+      <a href="#">Toys</a>
+    </div>
+    <div class="sub-nav-location">
+      📍 Chennai, 600001
+    </div>
+  </div>
+</nav>
+
+<!-- ── SMART MEASUREMENT PROMPT ── -->
+<div id="suggestion-strip" class="walmart-strip">
+  <div class="strip-inner">
+    <div class="strip-spark">✦</div>
+    <div class="strip-content">
+      <div class="strip-label">AI Style Assistant</div>
+      <div id="suggestion-text">
+        Analyze your fit in real-time to get perfectly sized clothing recommendations.
+      </div>
+      <div class="strip-actions" id="strip-actions">
+        <button class="btn btn-walmart-spark" onclick="openBodyScan()">✦ Real-Time Measurements</button>
+        <button class="btn btn-walmart-outline" onclick="openVirtualTryOn()" style="border-color: var(--walmart-blue); color: var(--walmart-blue);">✦ Virtual Try-On</button>
+        <button class="btn btn-walmart-outline" onclick="dismissSuggestion()">Dismiss</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── PAGE MAIN ── -->
+<main class="page-main">
+  <div class="section-head">
+    <h1 class="section-title">New Clothing Arrivals</h1>
+    <div class="section-sub" id="product-count">Showing items</div>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-group">
+      <label class="filter-label">📏 Size:</label>
+      <select id="filter-size" class="filter-select" onchange="applyFilters()">
+        <option value="all">All Sizes</option>
+        <option value="XS">XS</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+        <option value="XXL">XXL</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label class="filter-label">🧵 Fabric:</label>
+      <select id="filter-material" class="filter-select" onchange="applyFilters()">
+        <option value="all">All Fabrics</option>
+        <option value="cotton">Cotton</option>
+        <option value="linen">Linen</option>
+        <option value="polyester">Polyester</option>
+        <option value="denim">Denim</option>
+        <option value="wool">Wool</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label class="filter-label">💰 Max Price:</label>
+      <div class="slider-container">
+        <input type="range" id="filter-price" class="filter-slider" min="0" max="5000" step="100" value="5000" oninput="updatePriceLabel(); applyFilters()">
+        <span id="filter-price-label">₹5000</span>
+      </div>
+    </div>
+    <div class="filter-actions">
+      <button class="btn btn-walmart-outline" onclick="clearFilters()" style="padding: 8px 16px; font-size: 14px; display: flex; align-items: center; gap: 5px;"><span>✕</span> Clear Filters</button>
+    </div>
+  </div>
+
+  <div class="product-grid" id="product-grid">
+    <!-- Products will be injected here -->
+  </div>
+</main>
+
+<!-- ── PREFERENCE MODAL ── -->
+<div id="pref-modal">
+  <div class="modal-card">
+    <div class="modal-title">Personalize Your Fit</div>
+    <div class="modal-sub">Help us find the best sizes for you across all brands.</div>
+
+    <div class="pref-section">
+      <div class="pref-label">Typical Size</div>
+      <div class="chip-group" id="pref-size"></div>
+    </div>
+    <div class="pref-section">
+      <div class="pref-label">Preferred Fabric</div>
+      <div class="chip-group" id="pref-material"></div>
+    </div>
+
+    <div class="modal-footer">
+      <button class="btn btn-ghost" onclick="closeModal()">Cancel</button>
+      <button class="btn btn-primary" onclick="savePreferences()">Save Preferences</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── PRODUCT DETAIL MODAL ── -->
+<div id="product-modal">
+  <div class="product-modal-content">
+    <button class="modal-close-btn" onclick="closeProductModal()">✕</button>
+    <div class="product-detail-layout">
+      <div class="product-detail-left">
+        <img id="modal-product-img" src="" alt="Product Image" />
+      </div>
+      <div class="product-detail-right">
+        <h2 id="modal-product-name">Product Name</h2>
+        <div class="product-rating">⭐⭐⭐⭐⭐ (1,240 reviews)</div>
+        <hr />
+        <div class="product-price-block">
+          <span class="price-symbol">₹</span>
+          <span id="modal-product-price" class="price-value">0.00</span>
+        </div>
+        <div class="product-description">
+          <p><strong>About this item:</strong></p>
+          <ul id="modal-product-desc">
+            <li>High-quality material and durable design.</li>
+            <li>Perfect for daily wear or special occasions.</li>
+            <li>Classic style that never goes out of fashion.</li>
+          </ul>
+        </div>
+        <div class="product-size-selection">
+          <p><strong>Select Size:</strong></p>
+          <div id="modal-size-chips" class="chip-group"></div>
+          <div id="ai-size-recommendation" style="display: none; margin-top: 10px; font-size: 13px; color: #007600; font-weight: 500;">
+            ✨ <span id="ai-size-text">Best fit for you based on AI measurements</span>
+          </div>
+        </div>
+        <div class="product-action-btns">
+          <button class="btn btn-amazon-add" onclick="handleAddToCart()">Add to Cart</button>
+          <button class="btn btn-amazon-buy" onclick="handleBuyNow()">Buy Now</button>
+        </div>
+
+        <!-- AI Confidence Score -->
+        <div id="confidence-score-section" style="margin-top: 18px; padding: 14px 16px; background: #f8f9fb; border-radius: 10px; border: 1px solid #e3e4e6;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+            <span style="font-size: 13px; font-weight: 600; color: #333;">✦ AI Fit Confidence Score</span>
+            <span id="confidence-score-label" style="font-size: 15px; font-weight: 700; color: #007600;">0%</span>
+          </div>
+          <div style="background: #e0e0e0; border-radius: 20px; height: 10px; overflow: hidden;">
+            <div id="confidence-score-bar" style="height: 100%; border-radius: 20px; width: 0%; transition: width 0.8s ease; background: linear-gradient(90deg, #ffc220, #0071dc);"></div>
+          </div>
+          <div id="confidence-score-msg" style="font-size: 12px; color: #666; margin-top: 6px;"></div>
+        </div>
+
+        <div id="modal-size-chart-peter" style="display: none; margin-top: 25px; margin-bottom: 5px;">
+          <p><strong>Size Chart (Peter England)</strong></p>
+          <table class="size-chart-table">
+            <thead>
+              <tr><th>Size</th><th>Neck</th><th>Fit</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>38</td><td>15</td><td>Slim</td></tr>
+              <tr><td>39</td><td>15.5</td><td>Regular</td></tr>
+              <tr><td>40</td><td>16</td><td>Regular</td></tr>
+              <tr><td>42</td><td>17</td><td>Relaxed</td></tr>
+              <tr><td>44+</td><td>17.5+</td><td>Loose</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div id="modal-size-chart-george-polo" style="display: none; margin-top: 25px; margin-bottom: 5px;">
+          <p><strong>Size Chart (George Polo Shirt)</strong></p>
+          <table class="size-chart-table">
+            <thead>
+              <tr><th>Size</th><th>Chest (inches)</th><th>Sleeve (inches)</th><th>Length (inches)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>S</td><td>36–38</td><td>33</td><td>28</td></tr>
+              <tr><td>M</td><td>38–40</td><td>34</td><td>29</td></tr>
+              <tr><td>L</td><td>42–44</td><td>35</td><td>30</td></tr>
+              <tr><td>XL</td><td>46–48</td><td>36</td><td>31</td></tr>
+              <tr><td>2XL</td><td>50–52</td><td>37</td><td>32</td></tr>
+              <tr><td>3XL</td><td>54–56</td><td>38</td><td>33</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div id="modal-size-chart-louis" style="display: none; margin-top: 25px; margin-bottom: 5px;">
+          <p><strong>Size Chart (Louis Philippe)</strong></p>
+          <table class="size-chart-table">
+            <thead>
+              <tr><th>Size</th><th>Neck</th><th>Chest (garment approx)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>39</td><td>15.5</td><td>~47–48 inch shirt</td></tr>
+              <tr><td>40</td><td>16</td><td>~48–49 inch shirt</td></tr>
+              <tr><td>42</td><td>16.5</td><td>~49–50 inch shirt</td></tr>
+              <tr><td>44</td><td>17.5</td><td>~52 inch shirt</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div id="modal-size-chart-calvin" style="display: none; margin-top: 25px; margin-bottom: 5px;">
+          <p><strong>Size Chart (Calvin Klein)</strong></p>
+          <table class="size-chart-table">
+            <thead>
+              <tr><th>Size</th><th>US Size</th><th>Bust (inches)</th><th>Waist (inches)</th><th>Hip (inches)</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>XS</td><td>0–2</td><td>33–34</td><td>25.5–26.5</td><td>35.5–36.5</td></tr>
+              <tr><td>S</td><td>4–6</td><td>35–36</td><td>27.5–28.5</td><td>37.5–38.5</td></tr>
+              <tr><td>M</td><td>8–10</td><td>37–38</td><td>29.5–30.5</td><td>39.5–40.5</td></tr>
+              <tr><td>L</td><td>12–14</td><td>39–40</td><td>31.5–32.5</td><td>41.5–42.5</td></tr>
+              <tr><td>XL</td><td>16</td><td>43</td><td>35.5</td><td>45.5</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <hr />
+        <div class="product-reviews-section">
+          <p><strong>Customer Reviews</strong></p>
+          <div id="modal-reviews-list" class="reviews-list">
+            <p style="color:var(--text-sub); font-size:14px;">Loading reviews...</p>
+          </div>
+          <div class="add-review-form">
+            <textarea id="new-review-text" placeholder="Write a review..." rows="2" style="width:100%; border-radius:4px; border:1px solid #ddd; padding:8px;"></textarea>
+            <button class="btn btn-walmart-outline" style="width:100%; margin-top:5px; font-size:12px;" onclick="handleSubmitReview()">Submit Review</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── LOGIN / PROFILE MODAL ── -->
+<div id="login-modal">
+  <div class="modal-card">
+    <div class="modal-close" onclick="closeLoginModal()">✕</div>
+    <div id="login-form">
+      <div class="modal-title">Sign In</div>
+      <div class="modal-sub">Sign in to your Walmart account</div>
+      <div class="form-group">
+        <label>Email address</label>
+        <input type="email" id="login-email" placeholder="email@example.com" />
+      </div>
+      <div class="form-group">
+        <label>Password</label>
+        <input type="password" id="login-password" placeholder="••••••••" />
+      </div>
+      <button class="btn btn-primary" style="width:100%;" onclick="handleLogin()">Sign In</button>
+    </div>
+    
+    <div id="profile-details" style="display:none;">
+      <div class="modal-title">My Account</div>
+      <div class="profile-info">
+        <div class="profile-avatar">K</div>
+        <div class="profile-text">
+          <h3 id="profile-name">Kishore</h3>
+          <p id="profile-email">kishore@example.com</p>
+        </div>
+      </div>
+      <hr />
+      <div class="profile-stats">
+        <div class="stat-item">
+          <span class="stat-label">Member Since</span>
+          <span class="stat-val">April 2026</span>
+        </div>
+      </div>
+      <div class="profile-measurements" style="margin-top:20px; padding:15px; background:#f4f8fb; border-radius:8px; border:1px solid #e1e8ed;">
+        <h4 style="margin:0 0 10px 0; color:var(--walmart-blue);">My Body Measurements</h4>
+        <div id="profile-meas-data" style="font-size:14px; color:#555; margin-bottom:10px;">
+          No measurements saved yet.
+        </div>
+        <button class="btn btn-walmart-spark" style="width:100%; font-size:13px; padding:8px;" onclick="syncAIMeasurements()">Sync Latest AI Scan</button>
+      </div>
+      <button class="btn btn-ghost" style="width:100%; margin-top:20px;" onclick="handleLogout()">Sign Out</button>
+    </div>
+  </div>
+</div>
+
+<!-- ── CART / CHECKOUT MODAL ── -->
+<div id="cart-modal">
+  <div class="modal-card" style="width: 500px; max-width: 95%;">
+    <div class="modal-close" onclick="closeCartModal()">✕</div>
+    <div class="modal-title">Your Cart</div>
+    <div class="modal-sub" id="cart-empty-msg">Your cart is empty.</div>
+    
+    <div id="cart-items-list" class="cart-items-container"></div>
+    
+    <div id="cart-summary" style="display:none; margin-top: 20px;">
+      <hr />
+      <div class="summary-row">
+        <span>Subtotal (<span id="cart-summary-count">0</span> items)</span>
+        <span id="cart-subtotal">₹0.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Estimated Tax (8%)</span>
+        <span id="cart-tax">₹0.00</span>
+      </div>
+      <div class="summary-row total-row">
+        <span>Total</span>
+        <span id="cart-total">₹0.00</span>
+      </div>
+      <button class="btn btn-primary" style="width:100%; margin-top:20px; font-size: 16px;" onclick="handleCheckout()">
+        Proceed to Checkout
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ── PAYMENT MODAL ── -->
+<div id="payment-modal">
+  <div class="modal-card" style="width: 450px;">
+    <div class="modal-close" onclick="closePaymentModal()">✕</div>
+    <div class="modal-title">Payment Method</div>
+    <div class="modal-sub">Select how you'd like to pay</div>
+    
+    <div class="payment-options">
+      <div class="payment-item" onclick="selectPayment('upi')">
+        <input type="radio" name="pay-method" id="pay-upi" />
+        <label for="pay-upi">UPI (PhonePe, Google Pay, BHIM)</label>
+      </div>
+      <div class="payment-item" onclick="selectPayment('card')">
+        <input type="radio" name="pay-method" id="pay-card" />
+        <label for="pay-card">Credit / Debit Card</label>
+      </div>
+      <div class="payment-item" onclick="selectPayment('cod')">
+        <input type="radio" name="pay-method" id="pay-cod" />
+        <label for="pay-cod">Cash on Delivery (COD)</label>
+      </div>
+    </div>
+
+    <div class="order-summary-mini">
+      <div style="display:flex; justify-content:space-between; font-weight:700;">
+        <span>Final Total:</span>
+        <span id="payment-final-total">₹0.00</span>
+      </div>
+    </div>
+
+    <button class="btn btn-primary" style="width:100%; margin-top:20px;" onclick="processFinalPayment()">
+      Place Order
+    </button>
+  </div>
+</div>
+
+<div id="toast"></div>
+
+<!-- ── AI CHATBOX ── -->
+<div id="ai-chat-widget">
+  <button id="chat-toggle-btn" onclick="toggleChat()">
+    <span class="chat-icon">💬</span>
+  </button>
+  
+  <div id="chat-window" class="hidden">
+    <div class="chat-header">
+      <div class="chat-title">AI Shopping & Translation Guide</div>
+      <button class="chat-close-btn" onclick="toggleChat()">✕</button>
+    </div>
+    <div id="chat-messages">
+      <div class="chat-msg ai-msg">
+        Hi! I can help you with shopping or translate any message for you. How can I help?
+      </div>
+    </div>
+    <div class="chat-input-area">
+      <input type="text" id="chat-input" placeholder="Ask or translate anything..." onkeypress="handleChatKeypress(event)" />
+      <button id="chat-send-btn" onclick="sendChatMessage()">➤</button>
+    </div>
+  </div>
+</div>
+
+
+
+<!-- Size Warning Modal -->
+<div id="size-warning-modal" class="modal">
+  <div class="modal-content" style="max-width: 400px; text-align: center; padding: 30px;">
+    <div style="font-size: 50px; color: #ffa41c; margin-bottom: 15px;">⚠️</div>
+    <h3 style="margin-bottom: 15px;">Size Recommendation Alert</h3>
+    <p style="color: #565959; margin-bottom: 25px; line-height: 1.5;">
+      This is not your recommended fit based on your AI body scan. <br>
+      <strong>Please check once before ordering!</strong>
+    </p>
+    <div style="display: flex; gap: 10px; justify-content: center;">
+      <button class="btn btn-ghost" onclick="closeSizeWarning()" style="flex: 1; border: 1px solid #ddd;">Go Back</button>
+      <button class="btn btn-amazon-buy" id="proceed-anyway-btn" style="flex: 1; margin: 0;">Proceed Anyway</button>
+    </div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="suggestionEngine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
